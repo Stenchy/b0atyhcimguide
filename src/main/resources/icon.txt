@@ -1,0 +1,3 @@
+# Icon placeholder
+# For a proper icon, you would need a 16x16 or 32x32 PNG file
+# This is just a placeholder - replace with actual icon.png file
